@@ -1,7 +1,8 @@
 # Weather App
 
 ## Сборка и запуск проекта
-
+### 1. git clone https://github.com/SheriShK/weather.git
+cd weather
 
 ### 2. Установка зависимостей
 
